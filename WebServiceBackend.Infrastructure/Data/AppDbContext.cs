@@ -27,6 +27,7 @@ namespace WebServiceBackend.Infrastructure.Data
 
         public DbSet<TrnLoggingInfoEntity> TrnLoggingInfoEntity { get; set; }
         public DbSet<MstAuditTrailEntity> MstAuditTrailEntity { get; set; }
+        public DbSet<UserEntity> Users { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {

@@ -3,15 +3,18 @@
   "WorkspaceRootPath": "C:\\Users\\Lenovo\\source\\repos\\WebServiceBackend\\WebServiceBackend.Api\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{72A5E59C-7B0A-36FF-9B21-A714917477CF}|..\\WebServiceBackend.Infrastructure\\WebServiceBackend.Infrastructure.csproj|c:\\users\\lenovo\\source\\repos\\webservicebackend\\webservicebackend.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72A5E59C-7B0A-36FF-9B21-A714917477CF}|..\\WebServiceBackend.Infrastructure\\WebServiceBackend.Infrastructure.csproj|c:\\users\\lenovo\\source\\repos\\webservicebackend\\webservicebackend.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{36309AD5-390E-4012-AFB8-8B5DEC7603B2}|WebServiceBackend.Api\\WebServiceBackend.Api.csproj|c:\\users\\lenovo\\source\\repos\\webservicebackend\\webservicebackend.api\\webservicebackend.api\\extensions\\startupextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{36309AD5-390E-4012-AFB8-8B5DEC7603B2}|WebServiceBackend.Api\\WebServiceBackend.Api.csproj|solutionrelative:webservicebackend.api\\extensions\\startupextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{36309AD5-390E-4012-AFB8-8B5DEC7603B2}|WebServiceBackend.Api\\WebServiceBackend.Api.csproj|c:\\users\\lenovo\\source\\repos\\webservicebackend\\webservicebackend.api\\webservicebackend.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{36309AD5-390E-4012-AFB8-8B5DEC7603B2}|WebServiceBackend.Api\\WebServiceBackend.Api.csproj|solutionrelative:webservicebackend.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72A5E59C-7B0A-36FF-9B21-A714917477CF}|..\\WebServiceBackend.Infrastructure\\WebServiceBackend.Infrastructure.csproj|c:\\users\\lenovo\\source\\repos\\webservicebackend\\webservicebackend.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6CF9120A-C3C1-B624-BC20-12C4018295A5}|..\\WebServiceBackend.Application\\WebServiceBackend.Application.csproj|c:\\users\\lenovo\\source\\repos\\webservicebackend\\webservicebackend.application\\commands\\addtrnlogginginfocommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
@@ -22,9 +25,6 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{72A5E59C-7B0A-36FF-9B21-A714917477CF}|..\\WebServiceBackend.Infrastructure\\WebServiceBackend.Infrastructure.csproj|c:\\users\\lenovo\\source\\repos\\webservicebackend\\webservicebackend.infrastructure\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{72A5E59C-7B0A-36FF-9B21-A714917477CF}|..\\WebServiceBackend.Infrastructure\\WebServiceBackend.Infrastructure.csproj|c:\\users\\lenovo\\source\\repos\\webservicebackend\\webservicebackend.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{36309AD5-390E-4012-AFB8-8B5DEC7603B2}|WebServiceBackend.Api\\WebServiceBackend.Api.csproj|c:\\users\\lenovo\\source\\repos\\webservicebackend\\webservicebackend.api\\webservicebackend.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -108,7 +108,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
@@ -124,13 +124,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "DependencyInjection.cs",
               "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\WebServiceBackend\\WebServiceBackend.Infrastructure\\DependencyInjection.cs",
               "RelativeDocumentMoniker": "..\\WebServiceBackend.Infrastructure\\DependencyInjection.cs",
               "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\WebServiceBackend\\WebServiceBackend.Infrastructure\\DependencyInjection.cs",
               "RelativeToolTip": "..\\WebServiceBackend.Infrastructure\\DependencyInjection.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAIwCkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAIwCQAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-06T17:40:39.539Z",
               "EditorCaption": ""
@@ -149,13 +149,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\WebServiceBackend\\WebServiceBackend.Api\\WebServiceBackend.Api\\Program.cs",
               "RelativeDocumentMoniker": "WebServiceBackend.Api\\Program.cs",
               "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\WebServiceBackend\\WebServiceBackend.Api\\WebServiceBackend.Api\\Program.cs",
               "RelativeToolTip": "WebServiceBackend.Api\\Program.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAIwB8AAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwBkAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-05T04:15:01.208Z",
               "EditorCaption": ""
@@ -174,19 +174,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 0,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\WebServiceBackend\\WebServiceBackend.Infrastructure\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "..\\WebServiceBackend.Infrastructure\\Data\\AppDbContext.cs",
               "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\WebServiceBackend\\WebServiceBackend.Infrastructure\\Data\\AppDbContext.cs",
               "RelativeToolTip": "..\\WebServiceBackend.Infrastructure\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBsAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwCEAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-06T17:32:16.028Z"
+              "WhenOpened": "2025-10-06T17:32:16.028Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "WebServiceBackend.Api.csproj",
               "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\WebServiceBackend\\WebServiceBackend.Api\\WebServiceBackend.Api\\WebServiceBackend.Api.csproj",
               "RelativeDocumentMoniker": "WebServiceBackend.Api\\WebServiceBackend.Api.csproj",
@@ -199,7 +200,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "AddTrnLoggingInfoCommand.cs",
               "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\WebServiceBackend\\WebServiceBackend.Application\\Commands\\AddTrnLoggingInfoCommand.cs",
               "RelativeDocumentMoniker": "..\\WebServiceBackend.Application\\Commands\\AddTrnLoggingInfoCommand.cs",
@@ -212,13 +213,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "StartupExtension.cs",
               "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\WebServiceBackend\\WebServiceBackend.Api\\WebServiceBackend.Api\\Extensions\\StartupExtension.cs",
               "RelativeDocumentMoniker": "WebServiceBackend.Api\\Extensions\\StartupExtension.cs",
               "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\WebServiceBackend\\WebServiceBackend.Api\\WebServiceBackend.Api\\Extensions\\StartupExtension.cs",
               "RelativeToolTip": "WebServiceBackend.Api\\Extensions\\StartupExtension.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAQwFMAAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAAFMAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-06T13:49:43.319Z",
               "EditorCaption": ""
@@ -249,7 +250,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "AppDbContextFactory.cs",
               "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\WebServiceBackend\\WebServiceBackend.Infrastructure\\Data\\AppDbContextFactory.cs",
               "RelativeDocumentMoniker": "..\\WebServiceBackend.Infrastructure\\Data\\AppDbContextFactory.cs",

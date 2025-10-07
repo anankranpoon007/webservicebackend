@@ -17,6 +17,8 @@ namespace WebServiceBackend.Core.Options
     {
         public const string SectionName = "AppSettings";
         public string TimeZoneId { get; set; } = null!;
+        public string Version { get; set; } = null!;
+        public string Environment { get; set; } = null!;
         public List<string> IncludePaths { get; set; } = new();
         public LoggingOptions LoggingOptions { get; set; } = new();
     }

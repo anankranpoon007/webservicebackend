@@ -21,10 +21,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Middleware\" />
-  </ItemGroup>
-
-  <ItemGroup>
     <ProjectReference Include="..\..\WebServiceBackend.Application\WebServiceBackend.Application.csproj" />
     <ProjectReference Include="..\..\WebServiceBackend.Core\WebServiceBackend.Core.csproj" />
     <ProjectReference Include="..\..\WebServiceBackend.Infrastructure\WebServiceBackend.Infrastructure.csproj" />

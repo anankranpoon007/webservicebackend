@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WebServiceBackend.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f9085437b641c0f74427877eb20df0416e9bc324")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ade961cf6ea5ed8dd0a63b798d31fd4d71bddf75")]
 [assembly: System.Reflection.AssemblyProductAttribute("WebServiceBackend.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WebServiceBackend.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
