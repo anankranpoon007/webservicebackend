@@ -122,3 +122,4 @@ C:\Users\Lenovo\source\repos\WebServiceBackend\WebServiceBackend.Api\WebServiceB
 C:\Users\Lenovo\source\repos\WebServiceBackend\WebServiceBackend.Api\WebServiceBackend.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
 C:\Users\Lenovo\source\repos\WebServiceBackend\WebServiceBackend.Api\WebServiceBackend.Api\bin\Debug\net8.0\WebServiceBackend.Infrastructure.dll
 C:\Users\Lenovo\source\repos\WebServiceBackend\WebServiceBackend.Api\WebServiceBackend.Api\bin\Debug\net8.0\WebServiceBackend.Infrastructure.pdb
+C:\Users\Lenovo\source\repos\WebServiceBackend\WebServiceBackend.Api\WebServiceBackend.Api\obj\Debug\net8.0\WebServiceBackend.Api.sourcelink.json

@@ -13,3 +13,4 @@ C:\Users\Lenovo\source\repos\WebServiceBackend\WebServiceBackend.Infrastructure\
 C:\Users\Lenovo\source\repos\WebServiceBackend\WebServiceBackend.Infrastructure\obj\Debug\net8.0\refint\WebServiceBackend.Infrastructure.dll
 C:\Users\Lenovo\source\repos\WebServiceBackend\WebServiceBackend.Infrastructure\obj\Debug\net8.0\WebServiceBackend.Infrastructure.pdb
 C:\Users\Lenovo\source\repos\WebServiceBackend\WebServiceBackend.Infrastructure\obj\Debug\net8.0\ref\WebServiceBackend.Infrastructure.dll
+C:\Users\Lenovo\source\repos\WebServiceBackend\WebServiceBackend.Infrastructure\obj\Debug\net8.0\WebServiceBackend.Infrastructure.sourcelink.json

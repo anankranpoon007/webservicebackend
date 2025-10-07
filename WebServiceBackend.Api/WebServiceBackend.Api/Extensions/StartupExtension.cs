@@ -9,6 +9,7 @@ using WebServiceBackend.Application;
 using WebServiceBackend.Core;
 using WebServiceBackend.Core.Options;
 using WebServiceBackend.Core.Options.WebServiceBackend.Core.Options;
+using WebServiceBackend.Infrastructure;
 using WebServiceBackend.Infrastructure.Interceptors;
 
 namespace WebServiceBackend.Api.Extensions
@@ -80,9 +81,11 @@ namespace WebServiceBackend.Api.Extensions
             #endregion
 
             #region DI & Interceptors
+            service.AddInfrastructureDI();
             service.AddCoreDI(configuration);
             service.AddApplicationDI();
             service.AddSingleton<AuditTrailInterceptor>();
+            
             #endregion
 
             #region JWT Authentication

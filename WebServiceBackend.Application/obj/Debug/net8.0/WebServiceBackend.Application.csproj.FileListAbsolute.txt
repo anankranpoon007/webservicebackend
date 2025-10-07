@@ -13,3 +13,4 @@ C:\Users\Lenovo\source\repos\WebServiceBackend\WebServiceBackend.Application\obj
 C:\Users\Lenovo\source\repos\WebServiceBackend\WebServiceBackend.Application\bin\Debug\net8.0\WebServiceBackend.Core.dll
 C:\Users\Lenovo\source\repos\WebServiceBackend\WebServiceBackend.Application\bin\Debug\net8.0\WebServiceBackend.Core.pdb
 C:\Users\Lenovo\source\repos\WebServiceBackend\WebServiceBackend.Application\obj\Debug\net8.0\WebServi.073F3F18.Up2Date
+C:\Users\Lenovo\source\repos\WebServiceBackend\WebServiceBackend.Application\obj\Debug\net8.0\WebServiceBackend.Application.sourcelink.json

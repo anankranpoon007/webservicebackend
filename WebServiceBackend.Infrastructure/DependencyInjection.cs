@@ -4,6 +4,7 @@ using Microsoft.Extensions.Options;
 using WebServiceBackend.Core.Interfaces;
 using WebServiceBackend.Core.Options.WebServiceBackend.Core.Options;
 using WebServiceBackend.Infrastructure.Data;
+using WebServiceBackend.Infrastructure.Helpers;
 using WebServiceBackend.Infrastructure.Interceptors;
 using WebServiceBackend.Infrastructure.Repositories;
 
@@ -33,6 +34,8 @@ namespace WebServiceBackend.Infrastructure
                 }
             });
             services.AddScoped<ITrnLoggingInfoRepository, TrnLoggingInfoRepository>();
+            services.AddScoped<EncryptionHelper>();
+
 
             return services;
         }

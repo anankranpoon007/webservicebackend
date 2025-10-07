@@ -1,4 +1,5 @@
 ﻿using MediatR;
+using Microsoft.Extensions.Logging;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -10,12 +11,15 @@ using WebServiceBackend.Core.Interfaces;
 namespace WebServiceBackend.Application.Commands
 {
     public  record AddTrnLoggingInfoCommand(TrnLoggingInfoEntity trnLoggingInfo) : IRequest<TrnLoggingInfoEntity>;
-    public class AddTrnLoggingInfoCommandHandler : IRequestHandler<AddTrnLoggingInfoCommand,TrnLoggingInfoEntity>
+    public class AddTrnLoggingInfoCommandHandler : IRequestHandler<AddTrnLoggingInfoCommand, TrnLoggingInfoEntity>
     {
         private readonly ITrnLoggingInfoRepository _repository;
-        public AddTrnLoggingInfoCommandHandler(ITrnLoggingInfoRepository repository)
+        private readonly ILogger<AddTrnLoggingInfoCommandHandler> _logger;
+
+        public AddTrnLoggingInfoCommandHandler(ITrnLoggingInfoRepository repository, ILogger<AddTrnLoggingInfoCommandHandler> logger)
         {
             _repository = repository;
+            _logger = logger;
         }
         public async Task<TrnLoggingInfoEntity> Handle(AddTrnLoggingInfoCommand request, CancellationToken cancellationToken)
         { 

@@ -1,0 +1,67 @@
+# .NET
+bin/
+obj/
+*.user
+*.rsuser
+*.suo
+*.userprefs
+*.log
+*.vs/
+.vscode/
+*.dbmdl
+
+# Rider
+.idea/
+
+# Dotnet publish output
+publish/
+out/
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+.packages/
+
+# Docker
+**/Dockerfile.*
+**/docker-compose*.yml
+**/docker-compose*.yaml
+
+# Logs
+*.log
+
+# ASP.NET Core
+appsettings.*.json
+appsettings.Development.json
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# ASP.NET Data Protection keys (ถ้าใช้)
+root/.aspnet/DataProtection-Keys/
+
+# User secrets
+secrets.json
+
+# Others
+*.vsix
+*.cache
+*.pdb
+*.dll
+*.exe
+
+# JetBrains Rider local settings
+.idea/
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# Coverage
+coverage/
+
+# VS Code
+.vscode/
+
