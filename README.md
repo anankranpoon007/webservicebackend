@@ -21,6 +21,19 @@
 
 ---
 
+### การสร้าง Migration ด้วย Entity Framework Core
+
+ใช้คำสั่งนี้ใน **Package Manager Console** (Visual Studio):
+
+```powershell
+Add-Migration InitialCreate -Context AppDbContext -OutputDir Migrations/Postgres
+```
+
+### อัปเดตฐานข้อมูลด้วยคำสั่ง:
+```
+Update-Database -Context AppDbContext
+```
+
 ## วิธีรันโปรเจกต์ด้วย Docker Compose
 
 1. Clone โปรเจกต์นี้

@@ -34,6 +34,7 @@ namespace WebServiceBackend.Infrastructure
                 }
             });
             services.AddScoped<ITrnLoggingInfoRepository, TrnLoggingInfoRepository>();
+            services.AddScoped<IUserRepository, UserRepository>();
             services.AddScoped<EncryptionHelper>();
 
 

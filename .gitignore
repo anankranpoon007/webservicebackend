@@ -1,14 +1,15 @@
-# .NET
+# Build outputs
 bin/
 obj/
+
+# VS/Visual Studio
 *.user
 *.rsuser
 *.suo
 *.userprefs
 *.log
-*.vs/
+.vs/
 .vscode/
-*.dbmdl
 
 # Rider
 .idea/
@@ -31,7 +32,7 @@ out/
 # Logs
 *.log
 
-# ASP.NET Core
+# ASP.NET Core app settings (ถ้าต้องการปิดบัง config dev)
 appsettings.*.json
 appsettings.Development.json
 
@@ -52,16 +53,9 @@ secrets.json
 *.dll
 *.exe
 
-# JetBrains Rider local settings
-.idea/
-
 # Resharper
 _ReSharper*/
 *.DotSettings.user
 
-# Coverage
+# Coverage reports
 coverage/
-
-# VS Code
-.vscode/
-
