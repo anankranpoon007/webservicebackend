@@ -7,6 +7,8 @@ using Microsoft.OpenApi.Models;
 using System.Text;
 using WebServiceBackend.Application;
 using WebServiceBackend.Core;
+using WebServiceBackend.Core.Helpers;
+using WebServiceBackend.Core.Interfaces;
 using WebServiceBackend.Core.Options;
 using WebServiceBackend.Core.Options.WebServiceBackend.Core.Options;
 using WebServiceBackend.Infrastructure;
@@ -119,6 +121,8 @@ namespace WebServiceBackend.Api.Extensions
                     ClockSkew = TimeSpan.Zero
                 };
             });
+
+            service.AddScoped<IJwtTokenGenerator, JwtTokenGenerator>();
             #endregion
 
             #region Hangfire Background Jobs
